@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "160067532567",
+    "project_id": "zartekapp-3ab41",
+    "storage_bucket": "zartekapp-3ab41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160067532567:android:55df901af28fbd4096a952",
+        "android_client_info": {
+          "package_name": "com.example.ewire_task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "160067532567-lrjsoidss540fgc2u3ho8u4b2jkjqukr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ewire_task",
+            "certificate_hash": "31614ae94ee1846df992d76dca2a1cbd291c6446"
+          }
+        },
+        {
+          "client_id": "160067532567-jclivuulnsmuhte1mgtg9ma7ph1eofn2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVXhC6gOfFZFp-hUB576ADl-ksAsgukEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "160067532567-jclivuulnsmuhte1mgtg9ma7ph1eofn2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "160067532567-tgbmc6faj0ghq2mhah01t5uds89m133o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ewireTask"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160067532567:android:ee72fd8317f0fe6a96a952",
+        "android_client_info": {
+          "package_name": "com.example.zartek_task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "160067532567-2ec8e9tpp974dlhtssuod2jap1b3b981.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.zartek_task",
+            "certificate_hash": "31614ae94ee1846df992d76dca2a1cbd291c6446"
+          }
+        },
+        {
+          "client_id": "160067532567-jclivuulnsmuhte1mgtg9ma7ph1eofn2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVXhC6gOfFZFp-hUB576ADl-ksAsgukEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "160067532567-jclivuulnsmuhte1mgtg9ma7ph1eofn2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "160067532567-tgbmc6faj0ghq2mhah01t5uds89m133o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ewireTask"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
